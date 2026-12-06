@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boomerang WebTV</title>
+<style>
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  background:#101a35;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+header {
+  background:linear-gradient(120deg,#142b59,#345da0);
+  padding:22px 15px;
+  text-align:center;
+}
+.logo {
+  font-size:32px;
+  font-weight:900;
+  letter-spacing:-2px;
+}
+.logo span { color:#ffad36; }
+header p { margin:5px 0 0;color:#dce8ff; }
+nav {
+  display:flex;
+  overflow-x:auto;
+  background:#0b1228;
+  padding:12px;
+  gap:20px;
+}
+nav a {
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  white-space:nowrap;
+}
+nav a:hover { color:#ffad36; }
+main { padding:15px;max-width:900px;margin:auto; }
+.status {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+.live {
+  background:#d83232;
+  padding:6px 12px;
+  border-radius:5px;
+  font-size:12px;
+  font-weight:bold;
+}
+.player {
+  background:#05080f;
+  aspect-ratio:16/9;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border:2px solid #345da0;
+  border-radius:10px;
+  overflow:hidden;
+}
+video { width:100%;height:100%;object-fit:contain; }
+.placeholder { text-align:center;color:#aab9d7; }
+.placeholder strong { display:block;font-size:23px;color:white; }
+h2 { color:#ffad36;margin-top:28px; }
+.program {
+  background:#1d2e52;
+  padding:15px;
+  margin:9px 0;
+  border-radius:8px;
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+}
+.program time { color:#ffbd55;font-weight:bold; }
+footer {
+  margin-top:40px;
+  padding:25px;
+  text-align:center;
+  background:#090f20;
+  color:#9eacc9;
+  font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BOOMERANG<span>®</span></div>
+  <p>WEBTV • A sua televisão de animação</p>
+</header>
+
+<nav>
+  <a href="#inicio">INÍCIO</a>
+  <a href="#programacao">PROGRAMAÇÃO</a>
+  <a href="#sobre">SOBRE</a>
+</nav>
+
+<main id="inicio">
+  <div class="status">
+    <strong>BOOMERANG WEBTV</strong>
+    <span class="live">● CANAL ONLINE</span>
+  </div>
+
+  <div class="player">
+    <div class="placeholder">
+      <strong>BOOMERANG WEBTV</strong>
+      Sua programação começa aqui!
+    </div>
+  </div>
+
+  <h2>📺 Programação</h2>
+  <div id="programacao">
+    <div class="program"><time>06:00</time><span>Desenhos clássicos</span></div>
+    <div class="program"><time>08:00</time><span>Manhã animada</span></div>
+    <div class="program"><time>10:00</time><span>Hora da comédia</span></div>
+    <div class="program"><time>12:00</time><span>Sessão de animação</span></div>
+    <div class="program"><time>14:00</time><span>Clássicos da tarde</span></div>
+    <div class="program"><time>16:00</time><span>Maratona de desenhos</span></div>
+    <div class="program"><time>18:00</time><span>Hora da diversão</span></div>
+    <div class="program"><time>20:00</time><span>Sessão especial</span></div>
+    <div class="program"><time>22:00</time><span>Desenhos noturnos</span></div>
+  </div>
+
+  <h2 id="sobre">Sobre a emissora</h2>
+  <p>
+    A Boomerang WebTV é um projeto independente
+    dedicado à animação, nostalgia e diversão.
+  </p>
+</main>
+
+<footer>
+  BOOMERANG WEBTV © 2026<br>
+  Uma emissora independente.
+</footer>
+
+</body>
+</html>
